@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eatfoot</title>
+    <style>
+        @import url('./index.css');
+    </style>
+    <script src="./main.js" defer></script>
+</head>
+<body>
+    <div id="background-right"></div>
+    <div id="background-left"></div>
+    <button id="start">PLAY</button>
+    <div class="score-display">Score: <span id="score">0</span></div>
+    <div class="time-display hidden">Time: <span id="time">20.00</span>s</div>
+    <div id="start-screen" class="start-screen">
+        <h1>何意味</h1>
+        <button id="start-btn" class="btn">开始游戏</button>
+    </div>
+    <div id="game-screen" class="game-screen hidden">
+        <div class="board"></div>
+    </div>
+    <div id="game-over-screen" class="game-over-screen hidden">
+        <h2>游戏结束</h2>
+        <p>最终得分: <span id="final-score">0</span></p>
+        <p>CPS: <span id="cps">0.00</span></p>
+        <button id="restart-btn" class="btn">重新开始</button>
+    </div>
+</body>
+</html>
