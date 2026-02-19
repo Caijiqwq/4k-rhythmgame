@@ -138,6 +138,7 @@ document.addEventListener("keydown", function(event){
                     if(score>0){
                         cells[index].classList.add("game-over");
                         gameActive = false;
+                        clearInterval(timerInterval);
                         cells[index].addEventListener("animationend", function(){
                             endGame();
                         });
@@ -147,4 +148,5 @@ document.addEventListener("keydown", function(event){
             }
         }
     }
+
 });
